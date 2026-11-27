@@ -146,7 +146,7 @@
     <ClInclude Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.h" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TextFile.txt" />
+    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TestFile.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

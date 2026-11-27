@@ -1,7 +1,6 @@
 //Reader.h
 #pragma once
 #include <fstream>
-//#include <getline>
 
 class Reader
 {
