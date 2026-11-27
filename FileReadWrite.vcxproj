@@ -141,7 +141,6 @@
   <ItemGroup>
     <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Main.cpp" />
     <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.cpp" />
-    <ClCompile Include="FileReadWrite.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.h" />

@@ -15,9 +15,6 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="FileReadWrite.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
