@@ -1,0 +1,4 @@
+//TestFile.txt
+
+statement  = "This is a test."
+statement2 = "I like this."
