@@ -1,4 +1,3 @@
-//blah
-statement   = "Poop."
-statement2  = "Farts."
-Statement3  = "Bacon."
+ "Poop"
+ "Farts"
+ "Bacon"
