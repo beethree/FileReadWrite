@@ -139,14 +139,19 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Main.cpp" />
-    <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.cpp" />
+    <ClCompile Include="C:\Users\nu_2_\source\repos\FileReadWrite\Main.cpp" />
+    <ClCompile Include="C:\Users\nu_2_\source\repos\FileReadWrite\Reader.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.h" />
+    <ClInclude Include="C:\Users\nu_2_\source\repos\FileReadWrite\Reader.h" />
   </ItemGroup>
   <ItemGroup>
-    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TestFile.txt" />
+    <Text Include="C:\Users\nu_2_\source\repos\FileReadWrite\TestFile.txt">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <DeploymentContent Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</DeploymentContent>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <DeploymentContent Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DeploymentContent>
+    </Text>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

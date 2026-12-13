@@ -1,6 +1,7 @@
 //Reader.cpp
 #include "Reader.h"
 #include <string>
+#include <cstdio>
 
 std::string Reader::ReadFile(const std::string& filename)
 {
@@ -8,14 +9,18 @@ std::string Reader::ReadFile(const std::string& filename)
     std::string content;
     std::string line;
 
-    while (std::getline(file, line))
-    {
-        if (!line.empty())
-        {
-            content += line + "\n";
-            printf("Read line: %s\n", line.c_str());
-        }
-    }  
-
+	if (file.is_open())
+	{
+		while (std::getline(file, line))
+		{
+			content += line + "\n";
+			printf("Read line: %s\n", line.c_str());
+		}
+		file.close();
+	}
+	else
+	{
+		printf("Failed to open file: %s\n", filename.c_str());
+	}
     return content;
 }

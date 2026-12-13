@@ -10,6 +10,5 @@ int main()
 {
     Reader reader;
     std::string content = reader.ReadFile("TestFile.txt");
-    std::cout << content << std::endl;
     return 0;
 }

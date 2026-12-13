@@ -28,8 +28,6 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TestFile.txt">
-      <Filter>Resource Files</Filter>
-    </Text>
+    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TestFile.txt" />
   </ItemGroup>
 </Project>
