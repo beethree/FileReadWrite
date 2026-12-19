@@ -1,15 +1,15 @@
+#include <string>
 #ifndef READER_H 
 #define READER_H
 
 //Reader.h
 #pragma once
-#include <fstream>
+
 
 class Reader
 {
 public:
     std::string ReadFile(const std::string& filename);
-    
 
 private:
 

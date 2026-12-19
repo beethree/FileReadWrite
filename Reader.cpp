@@ -1,7 +1,7 @@
 //Reader.cpp
 #include "Reader.h"
 #include <string>
-#include <cstdio>
+#include <fstream>
 
 std::string Reader::ReadFile(const std::string& filename)
 {
@@ -11,14 +11,18 @@ std::string Reader::ReadFile(const std::string& filename)
 
 	if (file.is_open())
 	{
+		int lineNumber = 0;
+
 		while (std::getline(file, line))
 		{
 			content += line + "\n";
 			printf("Read line: %s\n", line.c_str());
 
-			this->value1 = line; // Store member variable value1
-			this->value2 = line; // Store member variable value2
-			this->value3 = line; // Store the member variable value3
+			if (lineNumber == 0) value1 = line;
+			else if (lineNumber == 1) value2 = line;
+			else if (lineNumber == 2) value3 = line;
+
+			++lineNumber;
 		}
 		file.close();
 	}
