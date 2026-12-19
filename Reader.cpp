@@ -31,9 +31,5 @@ std::string Reader::ReadFile(const std::string& filename)
 		printf("Failed to open file: %s\n", filename.c_str());
 	}
 
-	printf("value1: %s\n", value1.c_str());
-	printf("value2: %s\n", value2.c_str());
-	printf("value3: %s\n", value3.c_str());
-
     return content;
 }
