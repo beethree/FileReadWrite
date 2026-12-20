@@ -13,9 +13,11 @@ int main()
     Reader reader;
     reader.ReadFile("TestFile.txt");
 
-    std::cout << "from getter: " << reader.getValue1() << '\n'
-              << "from getter: " << reader.getValue2() << '\n'
-              << "from getter: " << reader.getValue3() << '\n';
-
+    std::cout << "getter: " << reader.getValue1() << '\n'
+              << "getter: " << reader.getValue2() << '\n'
+              << "getter: " << reader.getValue3() << '\n'
+              << "getter: " << reader.getValue4() << '\n'
+              << "getter: " << reader.getValue5() << '\n'
+              << "getter: " << reader.getValue6() << '\n';
     return 0;
 }

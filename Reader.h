@@ -5,20 +5,28 @@
 //Reader.h
 #pragma once
 
+using namespace std;
 
 class Reader
 {
 public:
-	std::string ReadFile(const std::string& filename);
+	string ReadFile(const std::string& filename);
 
-	std::string getValue1() const { return value1; }
-	std::string getValue2() const { return value2; }
-	std::string getValue3() const { return value3; }
+	string getValue1() const { return value1; }
+	string getValue2() const { return value2; }
+	string getValue3() const { return value3; }
+	string getValue4() const { return value4; }
+	int    getValue5() const { return value5; }
+	float  getValue6() const { return value6; }
+
 
 private:
-	std::string value1;
-	std::string value2;
-	std::string value3;
+	string value1;
+	string value2;
+	string value3;
+	string value4;
+	int    value5;
+	float  value6;
 };
 
 #endif // READER_H

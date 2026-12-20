@@ -21,6 +21,9 @@ std::string Reader::ReadFile(const std::string& filename)
 			if (lineNumber == 0) value1 = line;
 			else if (lineNumber == 1) value2 = line;
 			else if (lineNumber == 2) value3 = line;
+			else if (lineNumber == 3) value4 = line;
+			else if (lineNumber == 4) value5 = std::stoi(line);
+			else if (lineNumber == 5) value6 = std::stof(line);
 
 			++lineNumber;
 		}
