@@ -14,12 +14,28 @@ int main()
     reader.ReadFile("TestFile.txt");
 	User user;
 
-    std::cout << "getter: " << reader.getValue1() << '\n'
-              << "getter: " << reader.getValue2() << '\n'
-              << "getter: " << reader.getValue3() << '\n'
-              << "getter: " << reader.getValue4() << '\n'
-              << "getter: " << reader.getValue5() << '\n'
-              << "getter: " << reader.getValue6() << '\n';
+	std::cout << "Before Reader " << '\n'
+	    << '\n'
+		<< "before reader user value is: " << user.getValue1() << '\n'
+		<< "before reader user value is: " << user.getValue2() << '\n'
+		<< "before reader user value is: " << user.getValue3() << '\n'
+		<< "before reader user value is: " << user.getValue4() << '\n'
+		<< "before reader user value is: " << user.getValue5() << '\n'
+		<< "before reader user value is: " << user.getValue6() << '\n'
+	    << '\n';
+
+	std::cout << "Reader " << '\n'
+	    << '\n'
+		<< "reader reads in : " << reader.getValue1() << '\n'
+        << "reader reads in : " << reader.getValue2() << '\n'
+        << "reader reads in : " << reader.getValue3() << '\n'
+        << "reader reads in : " << reader.getValue4() << '\n'
+        << "reader reads in : " << reader.getValue5() << '\n'
+        << "reader reads in : " << reader.getValue6() << '\n'
+	    << '\n';
+	
+	std::cout << "Setting User Values " << '\n'
+		      << '\n';
 
 	std::cout << user.getValue1()
         << "user value is " << user.getValue5() << "\n";
