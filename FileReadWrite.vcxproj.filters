@@ -15,19 +15,25 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Main.cpp">
+    <ClCompile Include="C:\Users\nu_2_\source\repos\FileReadWrite\Main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.cpp">
+    <ClCompile Include="C:\Users\nu_2_\source\repos\FileReadWrite\Reader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\Reader.h">
+    <ClInclude Include="C:\Users\nu_2_\source\repos\FileReadWrite\Reader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="..\..\..\Documents\Bill\C_Plus_Plus\FileReadReplace\TestFile.txt" />
+    <Text Include="C:\Users\nu_2_\source\repos\FileReadWrite\TestFile.txt" />
   </ItemGroup>
 </Project>

@@ -1,10 +1,9 @@
-#include <string>
+//Reader.h
 #ifndef READER_H 
 #define READER_H
 
-//Reader.h
 #pragma once
-
+#include <string>
 using namespace std;
 
 class Reader
