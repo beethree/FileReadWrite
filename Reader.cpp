@@ -16,7 +16,7 @@ std::string Reader::ReadFile(const std::string& filename)
 		while (std::getline(file, line))
 		{
 			content += line + "\n";
-			printf("Read line: %s\n", line.c_str());
+			//printf("Read line: %s\n", line.c_str()); //debugging line
 
 			if (lineNumber == 0) value1 = line;
 			else if (lineNumber == 1) value2 = line;

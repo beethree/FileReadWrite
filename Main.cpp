@@ -22,7 +22,7 @@ int main()
               << "getter: " << reader.getValue6() << '\n';
 
 	std::cout << user.getValue1()
-        << " is " << user.getValue5() << "\n";
+        << "user value is " << user.getValue5() << "\n";
 
     return 0;
 }
